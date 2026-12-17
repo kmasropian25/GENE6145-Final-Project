@@ -1,0 +1,15 @@
+step	filter	before	removed	after
+1	not_biallelic_snv	5398	606	4792
+2	low_depth	4792	77	4715
+3	few_alt_reads	4715	1087	3628
+4	normal_evidence	3628	1777	1851
+5	low_mapq	1851	161	1690
+6	low_baseq	1690	28	1662
+7	read_end	1662	25	1637
+8	strand_bias	1637	47	1590
+9	orientation_bias	1590	8	1582
+10	clustered	1582	17	1565
+11	no_facets_segment	1565	1	1564
+12	homozygous_deletion	1564	0	1564
+13	below_min_ccf	1564	11	1553
+14	vaf_above_somatic_max	1553	1	1552
