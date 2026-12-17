@@ -138,7 +138,9 @@ RUN gatk --version && \
 
 # Folder where you can mount your data: docker run -v "$PWD":/data ...
 # Containers start in /data
-WORKDIR /data
+WORKDIR /work
+COPY docker/facets usr/local/bin/facets
+RUN chmod +x usr/local/bin/facets
 
 #################### Take home assignment ends here #################################
 #####################################################################################
